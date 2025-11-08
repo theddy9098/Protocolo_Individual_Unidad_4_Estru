@@ -1,17 +1,31 @@
 package Unidad4;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+        BinarySearchTree<Integer> arbol = new BinarySearchTree<>();
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
+        //Inserciones
+        arbol.insert(50);
+        arbol.insert(30);
+        arbol.insert(70);
+        arbol.insert(20);
+        arbol.insert(40);
+        arbol.insert(60);
+        arbol.insert(80);
+
+        System.out.println("Recorrido de Izquierda raiz Derecha:");
+        arbol.inOrder();
+
+        System.out.println("Recorrido desde la raiz:");
+        arbol.preOrder();
+
+        System.out.println("Recorrido de izquierda derecha raiz:");
+        arbol.postOrder();
+
+        System.out.println("Altura del árbol: " + arbol.height());
+        //busqeuda de numeros
+        System.out.println("¿El árbol contiene 60?: " + arbol.search(60));
+        System.out.println("¿El árbol contiene 100?: " + arbol.search(100));
     }
 }
